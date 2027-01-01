@@ -12,10 +12,6 @@
     :error "This installer is intended for ARM64 hAP ax3"
 }
 
-:if ([/disk/print count-only where where-mounted and parent=""] = 0) do={
-    :log warning "No USB disk detected; container data cannot be stored"
-}
-
 /file/mkdir ($USBDIR . "/MPRTestFiles")
 /file/mkdir ($USBDIR . "/MPRTestFiles/lua")
 /file/mkdir ($USBDIR . "/MPRTestFiles/bin")
